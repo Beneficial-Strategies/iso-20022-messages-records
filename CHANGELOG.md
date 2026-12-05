@@ -2,6 +2,12 @@
 
 The versions of this package have three parts, `design.breaking.compatible`: the first changes with a redesign, the second with a change that breaks existing users, the third with every other change. Newest first. Each entry is written from the issues closed since the previous release.
 
+## 1.1.0 (2026-12-05)
+
+* Breaking change: Requires Messages 1.1.0 and Primitives 1.2.0, where the numeric values of codes changed. Rebuild anything compiled against an earlier version (#21).
+* Added: First stable release: the records of 1.0.0-alpha, written by the source generator from the interfaces, depending on the stable Primitives 1.1.1 and Messages 1.0.1 (#18).
+* Changed: The README links to the packages by the names they have now (#6).
+
 ## 1.0.0 (2026-10-25)
 
 * Added: First stable release: the records of 1.0.0-alpha, written by the source generator from the interfaces, depending on the stable Primitives 1.1.1 and Messages 1.0.1 (#18).
